@@ -1,6 +1,4 @@
-import type { ProductIcon } from "../data/business"
-
-type Name = ProductIcon | "whatsapp" | "phone" | "pin" | "truck" | "check" | "plus" | "minus" | "arrow"
+type Name = "timber" | "roof" | "cement" | "nails" | "window" | "pipe" | "paint" | "rebar" | "whatsapp" | "phone" | "pin" | "truck" | "check" | "plus" | "minus" | "arrow" | "shield" | "close" | "list"
 
 // One solid icon set, drawn on a 24px grid.
 const paths: Record<Name, string> = {
@@ -19,6 +17,9 @@ const paths: Record<Name, string> = {
   check: "M9.6 16.2 5.4 12a1 1 0 0 0-1.4 1.4l4.9 4.9a1 1 0 0 0 1.4 0L20 8.6a1 1 0 0 0-1.4-1.4l-9 9Z",
   plus: "M12 4a1.25 1.25 0 0 1 1.25 1.25v5.5h5.5a1.25 1.25 0 0 1 0 2.5h-5.5v5.5a1.25 1.25 0 0 1-2.5 0v-5.5h-5.5a1.25 1.25 0 0 1 0-2.5h5.5v-5.5A1.25 1.25 0 0 1 12 4Z",
   minus: "M5.25 10.75h13.5a1.25 1.25 0 0 1 0 2.5H5.25a1.25 1.25 0 0 1 0-2.5Z",
+  shield: "M11.6 2.1a1 1 0 0 1 .8 0l7.5 3.2a1 1 0 0 1 .6.9V11c0 5-3.4 9.4-8.3 10.9a1 1 0 0 1-.4 0C6.9 20.4 3.5 16 3.5 11V6.2a1 1 0 0 1 .6-.9l7.5-3.2Zm4 7.2a1 1 0 0 0-1.4-1.4l-3.9 3.9-1.5-1.5a1 1 0 0 0-1.4 1.4l2.2 2.2a1 1 0 0 0 1.4 0l4.6-4.6Z",
+  close: "M6.3 4.9a1 1 0 0 0-1.4 1.4l5.7 5.7-5.7 5.7a1 1 0 1 0 1.4 1.4l5.7-5.7 5.7 5.7a1 1 0 0 0 1.4-1.4L13.4 12l5.7-5.7a1 1 0 0 0-1.4-1.4L12 10.6 6.3 4.9Z",
+  list: "M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm2 4a1 1 0 0 0 0 2h8a1 1 0 1 0 0-2H8Zm0 4a1 1 0 1 0 0 2h8a1 1 0 1 0 0-2H8Zm0 4a1 1 0 1 0 0 2h5a1 1 0 1 0 0-2H8Z",
   arrow: "M13.3 5.3a1 1 0 0 1 1.4 0l6 6a1 1 0 0 1 0 1.4l-6 6a1 1 0 0 1-1.4-1.4l4.3-4.3H4a1 1 0 1 1 0-2h13.6l-4.3-4.3a1 1 0 0 1 0-1.4Z",
 }
 
